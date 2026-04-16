@@ -1,0 +1,33 @@
+BancadaOS/
+├── src/
+│   ├── BancadaOS.Domain/              # Camada de Domínio (O Coração)
+│   │   ├── Entities/                  # OrdemServico.cs, Cliente.cs, Equipamento.cs
+│   │   ├── Enums/                     # StatusOS.cs (Aberto, EmAnalise, Finalizado)
+│   │   ├── Interfaces/                # IRepository.cs, IUnitOfWork.cs
+│   │   └── Exceptions/                # DomainException.cs (Regras de negócio violadas)
+│   │
+│   ├── BancadaOS.Application/         # Camada de Aplicação (Casos de Uso)
+│   │   ├── DTOs/                      # Requests e Responses (Input/Output)
+│   │   ├── Interfaces/                # IServicoOS.cs
+│   │   ├── Mappings/                  # AutoMapper ou Mapster profiles
+│   │   ├── Services/                  # Lógica de coordenação (ou Handlers se usar MediatR)
+│   │   └── Validators/                # FluentValidation (Validar regras de entrada)
+│   │
+│   ├── BancadaOS.Infrastructure/      # Camada de Infraestrutura (Detalhes Técnicos)
+│   │   ├── Data/
+│   │   │   ├── Context/               # ApplicationDbContext.cs (EF Core)
+│   │   │   ├── Repositories/          # Implementação dos repositórios
+│   │   │   └── Migrations/            # Migrações do banco de dados
+│   │   ├── Services/                  # EmailService, AuthService, Logging
+│   │   └── Configuration/             # Mapeamento Fluente (Entity Configuration)
+│   │
+│   └── BancadaOS.WebAPI/              # Camada de Apresentação (A Porta de Entrada)
+│       ├── Controllers/               # Endpoints da API
+│       ├── Middlewares/               # Tratamento de erros global, Logs de requisição
+│       ├── Extensions/                # Configurações de Dependency Injection
+│       ├── appsettings.json           # Strings de conexão e chaves JWT
+│       └── Program.cs                 # Configuração do Pipeline e Injeção
+│
+└── tests/                             # Testes Unitários e de Integração
+    ├── BancadaOS.UnitTests/
+    └── BancadaOS.IntegrationTests/

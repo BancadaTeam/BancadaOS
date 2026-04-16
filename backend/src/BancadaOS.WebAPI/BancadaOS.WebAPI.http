@@ -1,0 +1,6 @@
+@BancadaOS.WebAPI_HostAddress = http://localhost:5268
+
+GET {{BancadaOS.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

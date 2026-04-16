@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "gkUDpQ6JLPg=",
+  "success": true,
+  "projectFilePath": "/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/BancadaOS.Application.csproj",
+  "expectedPackageFiles": [
+    "/home/joao/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.4/microsoft.aspnetcore.app.ref.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BancadaOS.Application/BancadaOS.Application.csproj" />
+    <Project Path="src/BancadaOS.Domain/BancadaOS.Domain.csproj" />
+    <Project Path="src/BancadaOS.Infrastructure/BancadaOS.Infrastructure.csproj" />
+    <Project Path="src/BancadaOS.WebAPI/BancadaOS.WebAPI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BancadaOS.IntegrationTests/BancadaOS.IntegrationTests.csproj" />
+    <Project Path="tests/BancadaOS.UnitTests/BancadaOS.UnitTests.csproj" />
+  </Folder>
+</Solution>

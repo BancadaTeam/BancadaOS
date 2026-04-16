@@ -1,0 +1,16 @@
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/bin/Debug/net10.0/BancadaOS.Application.deps.json
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/bin/Debug/net10.0/BancadaOS.Application.dll
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/bin/Debug/net10.0/BancadaOS.Application.pdb
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/bin/Debug/net10.0/BancadaOS.Domain.dll
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/bin/Debug/net10.0/BancadaOS.Domain.pdb
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/obj/Debug/net10.0/BancadaOS.Application.csproj.AssemblyReference.cache
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/obj/Debug/net10.0/BancadaOS.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/obj/Debug/net10.0/BancadaOS.Application.AssemblyInfoInputs.cache
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/obj/Debug/net10.0/BancadaOS.Application.AssemblyInfo.cs
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/obj/Debug/net10.0/BancadaOS.Application.csproj.CoreCompileInputs.cache
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/obj/Debug/net10.0/BancadaOS.Application.sourcelink.json
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/obj/Debug/net10.0/BancadaO.2251668F.Up2Date
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/obj/Debug/net10.0/BancadaOS.Application.dll
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/obj/Debug/net10.0/refint/BancadaOS.Application.dll
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/obj/Debug/net10.0/BancadaOS.Application.pdb
+/home/joao/Projetos/BancadaOS/backend/src/BancadaOS.Application/obj/Debug/net10.0/ref/BancadaOS.Application.dll
